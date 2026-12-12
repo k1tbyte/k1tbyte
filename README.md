@@ -10,11 +10,15 @@ Questions or ideas? Open an issue [here](https://github.com/k1tbyte/k1tbyte/issu
 
 <div align="center">
 
+---
+
 Looking for **Wand Enhancer**? Check out **[Impulse](https://github.com/tweak-for-me/impulse)**
 
-</div>
-
 ---
+
+[My IDE setup (a fork of Zed)](https://github.com/k1tbyte/zed) 
+
+</div>
 
 <p align="center">
   <a href="https://github.com/tweak-for-me/impulse"><img src="https://github-stats-iota-ruddy.vercel.app/api/cards/project?repo=tweak-for-me/impulse&ribbon=active&preview=.github/media/cover.webp&tags=game-trainer,gpui,rust&theme=github_dark" width="414"></a>
